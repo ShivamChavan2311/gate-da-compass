@@ -1,0 +1,54 @@
+{
+  "papers": {
+    "2024": {
+      "detected": 65,
+      "imported": 65,
+      "marks": 100,
+      "missing": [],
+      "ambiguousHeadings": [],
+      "duplicateIds": [],
+      "parsedAnswers": 64,
+      "reviewOnly": [
+        59
+      ],
+      "unclassified": [],
+      "textReview": "Paper layout text used only for locating question pages. Equations and diagrams are read in the linked source PDF."
+    },
+    "2025": {
+      "detected": 65,
+      "imported": 65,
+      "marks": 100,
+      "missing": [],
+      "ambiguousHeadings": [],
+      "duplicateIds": [],
+      "parsedAnswers": 65,
+      "reviewOnly": [],
+      "unclassified": [],
+      "textReview": "Paper layout text used only for locating question pages. Equations and diagrams are read in the linked source PDF."
+    },
+    "2026": {
+      "detected": 65,
+      "imported": 65,
+      "marks": 100,
+      "missing": [],
+      "ambiguousHeadings": [],
+      "duplicateIds": [],
+      "parsedAnswers": 65,
+      "reviewOnly": [],
+      "unclassified": [],
+      "textReview": "Paper layout text used only for locating question pages. Equations and diagrams are read in the linked source PDF."
+    }
+  },
+  "lessonFormulaPracticeCounts": {
+    "ga": 4,
+    "prob": 5,
+    "la": 4,
+    "calc": 3,
+    "dsa": 4,
+    "db": 4,
+    "ml": 6,
+    "ai": 3
+  },
+  "classification": "First-pass editorial classification; review cross-topic placements.",
+  "syllabus": "Official scope represented by grouped units; some individual items need deeper dedicated examples."
+}

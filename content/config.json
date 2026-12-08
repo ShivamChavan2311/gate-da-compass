@@ -1,0 +1,14 @@
+{
+  "syllabusYear": 2027,
+  "syllabus": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf",
+  "aptitude": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GA_GATE2027_Syllabus.pdf",
+  "schedule": "https://gate2027.iitm.ac.in/",
+  "examTimestamp": null,
+  "examDateOnly": false,
+  "pattern": "https://gate2027.iitm.ac.in/question_paper_pattern",
+  "questions": 65,
+  "marks": 100,
+  "gaQuestions": 10,
+  "gaMarks": 15,
+  "snapshot": "425b38323fc20465e5bc707ec3a4a43c224e13a5"
+}
